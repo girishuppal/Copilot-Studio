@@ -31,3 +31,21 @@ Microsoft.Agent.Hosting.Cli installs as msagent
 
 > Create Agent
 > `msagent agent create --agent-type MCSAgent --agent-name 'F1 Agent' --schema-name contoso_visitorGuide --description 'Answers questions related to F1 sport' --initial-prompt 'Help new users understand about F1 sport, histories and drivers. Dont include information before year 2000' --environment-id '<dev-environment-id>' --project 'C:\Girish\F1Agent'`
+
+> Inspect Agent
+> `msagent agent show --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' `
+
+> Create Deployment
+> `msagent deployment create --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' --deployment-name develop --deployment-type dev --environment-id '<development-environment-id>'`
+
+> Deploy Agent
+> `msagent agent deploy --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' --deployment-name develop`
+
+> Run Evaluation
+> `msagent agent eval run --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' --environment-id '<dev-environment-id>' --from-csv 'C:\Girish\F1Agent\f1agent-eval.csv' --name F1AgentEval --watch`
+
+> Display Evaluation
+> `msagent agent eval show --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' --environment-id '<dev-environment-id>' --run-id '<returned-run-id>' --transcript`
+
+> Publish Agent
+> `msagent agent deploy --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' --deployment-name develop --publish`
