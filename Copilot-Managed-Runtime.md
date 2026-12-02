@@ -11,6 +11,9 @@ You can build an app in
 1. Copilot Studio
 1. Copilot Code
 1. Copilot Managed Runtime SDK
+
+Managed apps are located in https://managedapps.cloud.microsoft/
+
 <br>
 <hr>
 
