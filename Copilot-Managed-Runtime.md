@@ -6,13 +6,17 @@ Apps are hosted in Microsoft hosted environment
 
 Apps are visible in M365 Admin Centre for monitoring and management
 
+Managed apps are published in the Power Platform - Developer environment
+
 You can build an app in
 1. Copilot Cowork
 1. Copilot Studio
 1. Copilot Code
 1. Copilot Managed Runtime SDK
 
-Managed apps are located in https://managedapps.cloud.microsoft/
+Managed apps are located in 
+- `https://managedapps.cloud.microsoft/`
+- `https://preview.managedapps.cloud.microsoft/`
 
 <br>
 <hr>
