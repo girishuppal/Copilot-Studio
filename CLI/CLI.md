@@ -26,25 +26,25 @@ Microsoft.Agent.Hosting.Cli installs as msagent
 > Select corresponding environment <br/>
 > `msagent env select '<development-environment-id>'`
 
-> Authentication logout
+> Authentication logout <br>
 > `msagent auth logout`
 
-> Create Agent
+> Create Agent<br>
 > `msagent agent create --agent-type MCSAgent --agent-name 'F1 Agent' --schema-name contoso_visitorGuide --description 'Answers questions related to F1 sport' --initial-prompt 'Help new users understand about F1 sport, histories and drivers. Dont include information before year 2000' --environment-id '<dev-environment-id>' --project 'C:\Girish\F1Agent'`
 
-> Inspect Agent
+> Inspect Agent<br>
 > `msagent agent show --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' `
 
-> Create Deployment
+> Create Deployment<br>
 > `msagent deployment create --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' --deployment-name develop --deployment-type dev --environment-id '<development-environment-id>'`
 
-> Deploy Agent
+> Deploy Agent<br>
 > `msagent agent deploy --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' --deployment-name develop`
 
-> Run Evaluation
+> Run Evaluation<br>
 > `msagent agent eval run --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' --environment-id '<dev-environment-id>' --from-csv 'C:\Girish\F1Agent\f1agent-eval.csv' --name F1AgentEval --watch`
 
-> Display Evaluation
+> Display Evaluation<br>
 > `msagent agent eval show --project 'C:\Girish\F1Agent' --agent-name 'F1 Agent' --environment-id '<dev-environment-id>' --run-id '<returned-run-id>' --transcript`
 
 > Publish Agent
